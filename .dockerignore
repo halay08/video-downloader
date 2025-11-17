@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+*.mp4
+*.webm
+*.mkv
+*.m4a
+*.log
+.DS_Store
+.git
+.gitignore
+# yt-dlp temporary files (player scripts)
+*-player-script.js
+*.player-script.js
+downloads/
+
